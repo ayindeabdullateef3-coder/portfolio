@@ -63,7 +63,7 @@ function Header() {
           {["About", "Skills", "Projects", "Contact"].map(item =>
             <a key={item} href={`#${item.toLowerCase()}`} onClick={close}>{item}</a>
           )}
-          <a className="nav-download" href="/Ayinde-Lateef-CV.docx" download>Download CV ↓</a>
+          <a className="nav-download" href="/Ayinde-Lateef-CV-v2.docx" download>Download CV ↓</a>
         </div>
       </nav>
     </header>
